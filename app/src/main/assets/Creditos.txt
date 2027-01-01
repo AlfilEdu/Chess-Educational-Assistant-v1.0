@@ -1,0 +1,56 @@
+ALFIL 1.0
+
+Alfil es una aplicación independiente de análisis y entrenamiento de ajedrez clásico. La interfaz, las piezas Alfil, el lector de tableros y los ejercicios de práctica se integran en un proyecto de software libre. Puedes estudiar, modificar y compartir el programa bajo la Licencia Pública General de GNU, versión 3 o cualquier versión posterior. Se distribuye sin garantía. La descarga se acompaña del código fuente y de las instrucciones para compilarlo. Los componentes de terceros conservan sus licencias.
+
+MOTOR DE AJEDREZ
+
+Stockfish 19, © 2004–2026 The Stockfish developers. GPL v3 o posterior. Se incluye el programa UCI de la etiqueta sf_19, compilado para Android, y la red de evaluación nn-1a298aa575a0.nnue. La lista completa de autores se puede leer en «Autores de Stockfish».
+
+https://stockfishchess.org
+https://github.com/official-stockfish/Stockfish/tree/sf_19
+https://github.com/official-stockfish/networks
+
+APERTURAS Y RETOS
+
+3.865 posiciones del repertorio abierto de Lichess y 4.000 ejercicios seleccionados de su base de problemas. Datos CC0. Las aperturas se muestran con nomenclatura ECO y nombres parcialmente adaptados al español. Los ejercicios comienzan después de la jugada que origina el problema. La puntuación y las categorías corresponden a la selección incluida.
+
+https://github.com/lichess-org/chess-openings
+https://database.lichess.org/#puzzles
+https://creativecommons.org/publicdomain/zero/1.0/
+
+PIEZAS DEL TABLERO
+
+Alfil es un diseño propio. Los siguientes dibujos se incluyen como gráficos vectoriales en el proyecto. Para la aplicación se convirtieron a PNG con fondo transparente.
+
+• Mérida, Armando Hernández Marroquín. GPL v2 o posterior.
+• Clásicas (Cburnett), Colin M. L. Burnett. GPL v2 o posterior.
+• Chessnut, Alexis Luengas. Apache 2.0.
+• MPChess, Maxime Chupin. GPL v3 o posterior.
+
+https://github.com/lichess-org/lila/tree/master/public/piece
+https://github.com/lichess-org/lila/blob/master/COPYING.md
+https://github.com/LexLuengas/chessnut-pieces
+
+LECTURA DE TABLEROS
+
+El modelo local se entrenó con imágenes sintéticas creadas a partir de las piezas citadas y de otros diseños. Se modificaron escala, posición, contraste, color, nitidez y fondo. La colección de entrenamiento incluye variantes originales de Alfil, las piezas Celtic, Fantasy y Spatial de Maurizio Monge (MIT), RhosGFX (CC0) y Firi de James Faure (CC BY 4.0).
+
+https://github.com/maurimo/chess-art
+https://rhosgfx.itch.io/
+https://github.com/jfaure/Firi-pieceset
+https://creativecommons.org/licenses/by/4.0/
+
+TIPOGRAFÍA E ICONOS
+
+Manrope, © 2018 The Manrope Project Authors. SIL Open Font License 1.1.
+https://github.com/googlefonts/manrope
+
+Iconos Lucide, edición 0.562.0, convertidos al formato vectorial de Android. Lucide Contributors, ISC. Incluye partes de Feather, Cole Bemis, MIT.
+https://lucide.dev
+
+PARTIDAS PÚBLICAS
+
+Las partidas se solicitan a los servicios públicos de la plataforma elegida. Chess.com y Lichess son servicios independientes de Alfil. Las estimaciones de precisión, explicaciones y etiquetas de las jugadas son propias de esta aplicación.
+
+https://www.chess.com/news/view/published-data-api
+https://lichess.org/api
